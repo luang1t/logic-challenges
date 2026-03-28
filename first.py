@@ -1,3 +1,6 @@
+import sqlite3
+
+
 '''
 Challenge 1: The RPG Inventory Manager
 
